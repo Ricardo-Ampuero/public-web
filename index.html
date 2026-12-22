@@ -72,20 +72,21 @@ nav{position:sticky;top:0;z-index:100;background:rgba(249,249,246,.96);backdrop-
 
 /* ROLE CARDS */
 .roles{padding:60px 48px;max-width:1080px;margin:0 auto;border-bottom:1px solid var(--line)}
-.roles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.roles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:1000px){.roles-grid{grid-template-columns:repeat(2,1fr)}}
 .rc{padding:24px;border-radius:10px;border:1px solid;cursor:pointer;transition:transform .15s,filter .15s}
 .rc:hover{transform:translateY(-2px);filter:brightness(.97)}
-.rc.arb{background:var(--arb-bg);border-color:var(--arb-border)}.rc.ase{background:var(--ase-bg);border-color:var(--ase-border)}.rc.aca{background:var(--aca-bg);border-color:var(--aca-border)}
+.rc.arb{background:var(--arb-bg);border-color:var(--arb-border)}.rc.ase{background:var(--ase-bg);border-color:var(--ase-border)}.rc.aca{background:var(--aca-bg);border-color:var(--aca-border)}.rc.per{background:#f3ece1;border-color:#e2d3bd}
 .rc-dot{width:10px;height:10px;border-radius:50%;margin-bottom:16px}
-.arb .rc-dot{background:var(--arb-mid)}.ase .rc-dot{background:var(--ase-mid)}.aca .rc-dot{background:var(--aca-mid)}
+.arb .rc-dot{background:var(--arb-mid)}.ase .rc-dot{background:var(--ase-mid)}.aca .rc-dot{background:var(--aca-mid)}.per .rc-dot{background:#8a5a2b}
 .rc-role{font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.09em;margin-bottom:7px}
-.arb .rc-role{color:var(--arb-mid)}.ase .rc-role{color:var(--ase-mid)}.aca .rc-role{color:var(--aca-mid)}
+.arb .rc-role{color:var(--arb-mid)}.ase .rc-role{color:var(--ase-mid)}.aca .rc-role{color:var(--aca-mid)}.per .rc-role{color:#8a5a2b}
 .rc-title{font-family:var(--serif);font-size:17px;font-weight:500;margin-bottom:9px}
-.arb .rc-title{color:var(--arb-dark)}.ase .rc-title{color:var(--ase-dark)}.aca .rc-title{color:var(--aca-dark)}
+.arb .rc-title{color:var(--arb-dark)}.ase .rc-title{color:var(--ase-dark)}.aca .rc-title{color:var(--aca-dark)}.per .rc-title{color:#4f3312}
 .rc-desc{font-size:12px;line-height:1.6}
-.arb .rc-desc{color:var(--arb-mid)}.ase .rc-desc{color:var(--ase-mid)}.aca .rc-desc{color:var(--aca-mid)}
+.arb .rc-desc{color:var(--arb-mid)}.ase .rc-desc{color:var(--ase-mid)}.aca .rc-desc{color:var(--aca-mid)}.per .rc-desc{color:#8a5a2b}
 .rc-arrow{font-size:11px;margin-top:14px}
-.arb .rc-arrow{color:var(--arb-mid)}.ase .rc-arrow{color:var(--ase-mid)}.aca .rc-arrow{color:var(--aca-mid)}
+.arb .rc-arrow{color:var(--arb-mid)}.ase .rc-arrow{color:var(--ase-mid)}.aca .rc-arrow{color:var(--aca-mid)}.per .rc-arrow{color:#8a5a2b}
 
 /* PAGE HEADERS */
 .ph{padding:52px 48px 44px;border-bottom:1px solid}
@@ -291,7 +292,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
 
   <div class="roles">
     <div class="sec-lbl-sm" style="margin-bottom:6px">Áreas de práctica</div>
-    <div style="font-family:var(--serif);font-size:13px;color:var(--muted);margin-bottom:20px">Tres roles, una práctica</div>
+    <div style="font-family:var(--serif);font-size:13px;color:var(--muted);margin-bottom:20px">Cuatro áreas, una práctica</div>
     <div class="roles-grid">
       <div class="rc arb" onclick="goTo('arbitro')">
         <div class="rc-dot"></div>
@@ -313,6 +314,13 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="rc-title">Docencia e investigación</div>
         <div class="rc-desc">Profesor en UPC (desde 2011) y PUCP. Publicaciones en revistas especializadas en América Latina, Europa y EE.UU. Ponente en más de 60 conferencias nacionales e internacionales.</div>
         <div class="rc-arrow">Ver perfil académico →</div>
+      </div>
+      <div class="rc per" onclick="goTo('peritajes')">
+        <div class="rc-dot"></div>
+        <div class="rc-role">Peritajes</div>
+        <div class="rc-title">Opinión experta en derecho peruano</div>
+        <div class="rc-desc">Informes periciales y testimonio como experto independiente en derecho peruano para arbitrajes internacionales y cortes extranjeras.</div>
+        <div class="rc-arrow">Ver peritajes →</div>
       </div>
     </div>
   </div>
@@ -1078,9 +1086,19 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
     <!-- EN MEDIOS -->
     <div class="sec">
       <div class="sec-head"><div class="s-lbl">Prensa y entrevistas</div><div class="s-h">En medios</div></div>
+      <p style="font-size:13px;color:var(--mid);margin-bottom:14px;line-height:1.6">Consultado por Diario Gestión y otros medios sobre arbitraje de inversión, controversias con el Estado y ejecución de laudos.</p>
       <div style="display:flex;flex-direction:column">
         <div class="conf-item">"Bienes y arbitraje: Justicia fuera de los tribunales" <span style="color:var(--muted);font-size:11px">· Junio 2026 · LP – Pasión por el Derecho · <a href="https://www.youtube.com/live/3kHFPj3qqvk" target="_blank" style="color:inherit">Ver entrevista →</a></span></div>
         <div class="conf-item">"Agua sí, oro no: la consigna que puso en jaque el modelo minero de República Dominicana" <span style="color:var(--muted);font-size:11px">· Mayo 2026 · El País · <a href="https://elpais.com/america-futura/2026-05-20/agua-si-oro-no-la-consigna-que-puso-en-jaque-el-modelo-minero-de-republica-dominicana.html" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Perú otra vez es el país de la región más demandado ante el CIADI: ¿qué se reclama al país?" <span style="color:var(--muted);font-size:11px">· Marzo 2026 · Gestión · <a href="https://gestion.pe/economia/peru-otra-vez-es-el-pais-de-la-region-mas-demandado-ante-el-ciadi-que-se-reclama-al-pais-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Perú entre los países más demandados ante el CIADI, ¿cuántos casos acumula?" <span style="color:var(--muted);font-size:11px">· Enero 2026 · Gestión · <a href="https://gestion.pe/economia/peru-ahora-es-el-segundo-pais-en-latinoamerica-mas-demandado-ante-el-ciadi-quien-le-gano-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Dueño de Real Madrid, Florentino Pérez, busca “embargar” al Perú: un revés en caso Metro de Lima por la Línea 2" <span style="color:var(--muted);font-size:11px">· Agosto 2025 · Gestión · <a href="https://gestion.pe/economia/dueno-de-real-madrid-florentino-perez-busca-embargar-al-peru-un-reves-en-caso-metro-de-lima-por-la-linea-2-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Perú nuevamente “lidera” como el país de la región más demandado ante CIADI" <span style="color:var(--muted);font-size:11px">· Febrero 2025 · Gestión · <a href="https://gestion.pe/economia/peru-nuevamente-lidera-como-el-pais-de-la-region-mas-demandado-ante-ciadi-arbitraje-internacional-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Majes Siguas II: dos caminos en medio del desacuerdo entre las partes" <span style="color:var(--muted);font-size:11px">· Septiembre 2023 · Gestión · <a href="https://gestion.pe/economia/majes-siguas-ii-dos-caminos-en-medio-del-desacuerdo-entre-las-partes-majes-siguas-proyecto-de-irrigacion-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Chavimochic III: Los pedidos de la concesionaria y los planes del Midagri tras laudo" <span style="color:var(--muted);font-size:11px">· Noviembre 2022 · Gestión · <a href="https://gestion.pe/economia/chavimochic-odebrecht-los-pedidos-de-la-concesionaria-y-los-planes-del-midagri-tras-laudo-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Chavimochic III: los millones que se mueven entre el Estado y la concesionaria tras el arbitraje" <span style="color:var(--muted);font-size:11px">· Octubre 2022 · Gestión · <a href="https://gestion.pe/economia/chavimochic-iii-los-millones-que-se-mueven-entre-el-estado-y-la-concesionaria-tras-el-arbitraje-chavimochic-iii-laudo-arbitral-odebrecht-grana-y-montero-decision-la-libertad-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Chavimochic III en riesgo de paralizarse por cinco años más" <span style="color:var(--muted);font-size:11px">· Octubre 2022 · Gestión · <a href="https://gestion.pe/economia/anibal-torres-sobre-chavimochic-iii-tribunal-arbitral-ya-resolvio-el-contrato-no-hay-mas-adenda-chavimochic-peru-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"Odebrecht contra el Estado: así funciona la comisión encargada de defender al Perú en el arbitraje" <span style="color:var(--muted);font-size:11px">· Febrero 2020 · El Comercio · <a href="https://elcomercio.pe/politica/sicreci-odebrecht-contra-el-estado-asi-funciona-la-comision-encargada-de-defender-al-peru-en-el-arbitraje-gasoducto-del-sur-noticia/" target="_blank" style="color:inherit">Leer nota →</a></span></div>
         <div class="conf-item">"View from Peru: an interview with Ricardo Ampuero Llerena" <span style="color:var(--muted);font-size:11px">· Global Arbitration Review · <a href="https://globalarbitrationreview.com/article/view-peru-interview-ricardo-ampuero-llerena" target="_blank" style="color:inherit">Leer entrevista →</a></span></div>
       </div>
     </div>
