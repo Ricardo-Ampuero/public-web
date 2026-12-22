@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ricardo Ampuero Llerena — Árbitro · Asesor · Académico</title>
-<meta name="description" content="Ricardo Ampuero Llerena — Árbitro y consultor en arbitraje nacional e internacional, derecho de inversiones y resolución de controversias complejas. Profesor en UPC y PUCP. Lima, Perú.">
+<title>Ricardo Ampuero Llerena | Árbitro y abogado en arbitraje internacional, Lima</title>
+<meta name="description" content="Árbitro y asesor en arbitraje comercial, de inversión y con el Estado. Experto en derecho peruano. LL.M. Columbia University. Profesor en UPC y PUCP. Lima, Perú.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
@@ -45,6 +45,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(249,249,246,.96);backdrop-
 .nl.arb{color:var(--arb-dark)}.nl.arb.on,.nl.arb:hover{background:var(--arb-bg);border-color:var(--arb-border)}
 .nl.ase{color:var(--ase-dark)}.nl.ase.on,.nl.ase:hover{background:var(--ase-bg);border-color:var(--ase-border)}
 .nl.aca{color:var(--aca-dark)}.nl.aca.on,.nl.aca:hover{background:var(--aca-bg);border-color:var(--aca-border)}
+.nl.per{color:#4f3312}.nl.per.on,.nl.per:hover{background:#f3ece1;border-color:#e2d3bd}
 .nl.home{color:var(--mid)}.nl.home:hover{background:#efefeb;color:var(--ink)}
 .nav-cta{font-size:12px;font-weight:500;padding:8px 18px;border-radius:6px;background:var(--black);color:var(--white);border:none;cursor:pointer;transition:opacity .15s}
 .nav-cta:hover{opacity:.8}
@@ -257,6 +258,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
     <button class="nl arb" onclick="goTo('arbitro')">Árbitro</button>
     <button class="nl ase" onclick="goTo('asesor')">Asesor legal</button>
     <button class="nl aca" onclick="goTo('academico')">Académico</button>
+    <button class="nl per" onclick="goTo('peritajes')">Peritajes</button>
   </div>
   <button class="nav-cta" onclick="goTo('contacto')">Contactar</button>
 </nav>
@@ -267,9 +269,9 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
 <div id="page-inicio" class="page active">
   <div class="hero">
     <div>
-      <div class="hero-ey">Abogado y árbitro internacional · Lima, Perú · ES / EN</div>
+      <div class="hero-ey">Abogado y árbitro internacional · Lima, Perú</div>
       <h1 class="hero-name">Ricardo<br><em>Ampuero</em><br>Llerena</h1>
-      <p class="hero-bio">Abogado peruano con más de 15 años de experiencia en arbitraje internacional, derecho de inversiones y solución de controversias con el Estado. Árbitro y asesor en procesos ante la CCI, el CIADI, tribunales Ad Hoc y otros centros nacionales e internacionales. LL.M., Columbia University (Fulbright Scholar). Abogado por la UPC (Valedictorian). Docente universitario en la PUCP y la UPC.</p>
+      <p class="hero-bio">Abogado peruano con más de 15 años de experiencia en arbitraje internacional, derecho de inversiones y solución de controversias con el Estado. Árbitro en procesos nacionales e internacionales administrados por la CCI y otros centros, así como en arbitrajes ad hoc. Como asesor y representante de parte, cuenta con experiencia en controversias ante la CCI, el CIADI, la CPA y bajo las reglas de la CNUDMI. LL.M., Columbia University (Fulbright Scholar). Abogado por la UPC (Valedictorian). Docente universitario en la PUCP y la UPC.</p>
       <div class="hero-ctas">
         <button class="btn-p" onclick="goTo('contacto')">Contactar para arbitraje</button>
         <a href="https://drive.google.com/uc?export=download&id=1kWxXOTCdBAgCmrBOwcOw-c-8Jua7ZphH" class="btn-s" target="_blank">Descargar hoja de vida</a>
@@ -283,7 +285,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
   <div class="metrics">
     <div class="met"><div class="mv">+15</div><div class="ml">Años de práctica</div><div class="ms">Sector público y privado</div></div>
     <div class="met"><div class="mv">Leaders League</div><div class="ml">Arbitrator to Watch</div><div class="ms">2026 · Perú</div></div>
-    <div class="met"><div class="mv">US$28.5M</div><div class="ml">Caso CCI ganado</div><div class="ms">Proyecto Bayóvar · 2025</div></div>
+    <div class="met"><div class="mv">US$28.5M</div><div class="ml">A favor del Estado peruano</div><div class="ms">Caso CCI · Proyecto Bayóvar · 2025</div></div>
     <div class="met"><div class="mv">UPC · PUCP</div><div class="ml">Docencia universitaria</div><div class="ms">Desde 2011</div></div>
   </div>
 
@@ -309,7 +311,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="rc-dot"></div>
         <div class="rc-role">Académico</div>
         <div class="rc-title">Docencia e investigación</div>
-        <div class="rc-desc">Profesor en UPC (desde 2011) y PUCP. Publicaciones en revistas especializadas en América Latina, Europa y EE.UU. Ponente en más de 60 conferencias internacionales.</div>
+        <div class="rc-desc">Profesor en UPC (desde 2011) y PUCP. Publicaciones en revistas especializadas en América Latina, Europa y EE.UU. Ponente en más de 60 conferencias nacionales e internacionales.</div>
         <div class="rc-arrow">Ver perfil académico →</div>
       </div>
     </div>
@@ -426,6 +428,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         </div>
       </div>
       <p style="font-size:12px;color:var(--muted);margin-top:16px;font-style:italic">Más de 40 casos gestionados, incluyendo sectores de seguridad, educación, saneamiento y otros. Detalles completos bajo solicitud.</p>
+      <p style="font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6">Antes de aceptar un encargo, verifica posibles conflictos de interés y revela las circunstancias pertinentes conforme a las Directrices de la IBA sobre Conflictos de Intereses en Arbitraje Internacional.</p>
     </div>
 
     <!-- 2. ESPECIALIZACIÓN -->
@@ -454,10 +457,11 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="spec-r"><div class="spec-l">UNASUR</div><div class="spec-v">Miembro de la delegación peruana en el Grupo de Trabajo de Expertos de Alto Nivel en Mecanismos de Solución de Controversias de Inversión.</div></div>
         <div class="spec-r"><div class="spec-l">CIADI · ICSID</div><div class="spec-v">Representante del Estado peruano para el proceso de enmiendas a las Reglas y Reglamento del CIADI.</div></div>
         <div class="spec-r"><div class="spec-l">CNUDMI · UNCITRAL</div><div class="spec-v">Miembro de la delegación peruana en el Grupo de Trabajo III de la CNUDMI sobre Posible Reforma del Sistema de Solución de Controversias Inversionista-Estado.</div></div>
-        <div class="spec-r"><div class="spec-l">CCI — ICC</div><div class="spec-v">Integrante del Task Force de la Comisión de Arbitraje y ADR de la Cámara de Comercio Internacional: "Addressing Issues of Corruption in International Arbitration".</div></div>
+        <div class="spec-r"><div class="spec-l">CCI — ICC</div><div class="spec-v">Integrante del Task Force de la Comisión de Arbitraje y ADR de la CCI «Addressing Issues of Corruption in International Arbitration», cuyo informe, <a href="https://iccwbo.org/news-publications/report/the-corruption-inquiry-addressing-issues-of-corruption-in-international-arbitration/" target="_blank" style="color:inherit"><em>The Corruption Inquiry</em></a>, se publicó en noviembre de 2026.</div></div>
+        <div class="spec-r"><div class="spec-l">CIIAM</div><div class="spec-v">Miembro del Grupo de Trabajo de Arbitraje de Inversiones y con Estados del Centro Internacional Iberoamericano de Arbitraje.</div></div>
         <div class="spec-r"><div class="spec-l">Colegio de Abogados de Lima</div><div class="spec-v">Miembro de la Comisión de Estudio de Derecho Público Económico del Colegio de Abogados de Lima.</div></div>
         <div class="spec-r"><div class="spec-l">ITA</div><div class="spec-v">Integrante del Task Force del Institute for Transnational Arbitration (ITA) en representación legal de Estados Americanos en arbitraje de inversiones.</div></div>
-        <div class="spec-r"><div class="spec-l">ICC YAAF</div><div class="spec-v">Representante Regional del Capítulo Latinoamericano del Foro de Jóvenes en Arbitraje y ADR de la CCI (ICCYAAF). Mandato 2021–2024.</div></div>
+        <div class="spec-r"><div class="spec-l">ICC YAAF</div><div class="spec-v">Representante Regional para América Latina del Foro de Jóvenes en Arbitraje y ADR de la CCI (ICC YAAF) entre 2021 y 2024.</div></div>
       </div>
     </div>
 
@@ -470,6 +474,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
 
       <div class="lista-list">
         <div class="lr"><div class="l-dot"></div><div class="l-name">Cámara Internacional de Arbitraje de París — CAIP (Paris International Arbitration Chamber)</div><div class="l-badge">Internacional · 2025</div></div>
+        <div class="lr"><div class="l-dot"></div><div class="l-name">Centro de Arbitraje y Conciliación de la Cámara de Comercio de Guatemala (CENAC)</div><div class="l-badge">Internacional · 2026</div></div>
         <div class="lr"><div class="l-dot"></div><div class="l-name">Centro de Arbitraje de la Cámara de Comercio de Lima (CCL)</div><div class="l-badge">Nacional</div></div>
         <div class="lr"><div class="l-dot"></div><div class="l-name">Centro Internacional de Arbitraje AmCham Perú</div><div class="l-badge">Nacional</div></div>
         <div class="lr"><div class="l-dot"></div><div class="l-name">Centro de Análisis y Resolución de Conflictos — CARC-PUCP</div><div class="l-badge">Nacional</div></div>
@@ -478,6 +483,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="lr"><div class="l-dot"></div><div class="l-name">Centro Internacional de Arbitraje, Conciliación y Mecanismos Alternativos de Resolución de Conflictos (CIMARC)</div><div class="l-badge">Nacional</div></div>
         <div class="lr"><div class="l-dot"></div><div class="l-name">Centro de Arbitraje Arbitrare</div><div class="l-badge">Nacional</div></div>
         <div class="lr"><div class="l-dot"></div><div class="l-name">Centro de Arbitraje de la Cámara de Comercio Chancay World</div><div class="l-badge">Nacional</div></div>
+        <div class="lr"><div class="l-dot"></div><div class="l-name">Centro de Arbitraje del Ilustre Colegio de Abogados de Lima</div><div class="l-badge">Nacional · 2026</div></div>
         <div class="lr"><div class="l-dot"></div><div class="l-name">Registro Nacional de Árbitros — RNA OSCE</div><div class="l-badge">Contratación pública</div></div>
       </div>
     </div>
@@ -519,7 +525,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="cc-t" style="font-size:15px">Empresa minera c. AMSAC y PROINVERSIÓN — Proyecto Bayóvar, Piura</div>
         <div class="cc-d" style="font-size:13px">Representación legal de AMSAC (empresa de accionariado estatal peruana) en una disputa relativa al cálculo de regalías de un contrato del sector de minería. Proceso administrado por la Corte Internacional de Arbitraje de la CCI. Fallo íntegramente favorable. El 100% de las regalías contractuales del Proyecto Bayóvar son distribuidas en la Región de Piura.</div>
         <div class="cc-metrics">
-          <div class="cm"><div class="cm-v">US$28.5M</div><div class="cm-l">Monto ordenado pagar</div></div>
+          <div class="cm"><div class="cm-v">US$28.5M</div><div class="cm-l">A favor del Estado peruano, incluida la devolución de costos</div></div>
           <div class="cm"><div class="cm-v">100%</div><div class="cm-l">Regalías a Piura</div></div>
           <div class="cm"><div class="cm-v">CCI</div><div class="cm-l">Institución arbitral</div></div>
         </div>
@@ -631,7 +637,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
           <div class="tl-body">
             <div class="tl-t">Consultor Independiente &amp; Árbitro</div>
             <div class="tl-o">Práctica independiente · Lima, Perú</div>
-            <div class="tl-d">Árbitro independiente y consultor con más de 40 casos gestionados en arbitraje nacional e internacional, actuando como presidente de tribunal, árbitro único y coárbitro en procedimientos ad hoc e institucionales ante la CCI, CIADI/ICSID, UNCITRAL, CCL, CARC-PUCP y AmCham Perú, en materias de infraestructura, energía, contratación pública y asociaciones público-privadas. Reconocido por Leaders League como "Arbitrator to Watch 2026" en función de su calidad técnica, integridad procesal y trayectoria en controversias complejas. Incorporado en 2025 a la lista de árbitros de la Cámara Internacional de Arbitraje de París (CAIP). Asesora a empresas privadas y entidades estatales en estrategias de resolución de controversias desde la etapa de prevención y asignación de riesgos contractuales hasta el arbitraje y la ejecución de laudos. Citado regularmente por Diario Gestión como experto técnico en tendencias del CIADI, tratados de inversión y riesgo regulatorio en controversias inversionista-Estado. Lidera iniciativas académicas y de investigación a nivel regional sobre arbitraje contemporáneo, reforma del derecho de inversiones y prevención de disputas en proyectos de concesión de largo plazo.</div>
+            <div class="tl-d">Árbitro independiente y consultor con más de 40 casos gestionados. Como árbitro, se desempeña como presidente de tribunal, árbitro único y coárbitro en procedimientos ad hoc e institucionales ante la CCI, la CCL, el CARC-PUCP y otros centros, en materias de infraestructura, energía, contratación pública y asociaciones público-privadas. Como asesor y representante de parte, cuenta con experiencia en controversias ante la CCI, el CIADI, la CPA y bajo las reglas de la CNUDMI. Reconocido por Leaders League como "Arbitrator to Watch 2026" en función de su calidad técnica, integridad procesal y trayectoria en controversias complejas. Integra las listas de árbitros de la Cámara Internacional de Arbitraje de París (CAIP, 2025) y del Centro de Arbitraje y Conciliación de la Cámara de Comercio de Guatemala (CENAC, 2026). Asesora a empresas privadas y entidades estatales en estrategias de resolución de controversias desde la etapa de prevención y asignación de riesgos contractuales hasta el arbitraje y la ejecución de laudos. Citado regularmente por Diario Gestión como experto técnico en tendencias del CIADI, tratados de inversión y riesgo regulatorio en controversias inversionista-Estado. Lidera iniciativas académicas y de investigación a nivel regional sobre arbitraje contemporáneo, reforma del derecho de inversiones y prevención de disputas en proyectos de concesión de largo plazo.</div>
           </div>
         </div>
         <div class="tl-item">
@@ -677,7 +683,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
       <div class="ph-content">
         <span class="role-pill">Académico</span>
         <h2 class="ph-h">Docencia, investigación<br>y pensamiento jurídico</h2>
-        <p class="ph-p">Profesor en UPC (desde 2011) y PUCP. Autor de más de 15 publicaciones académicas en revistas especializadas de América Latina, Europa y EE.UU. Ponente en más de 60 conferencias internacionales.</p>
+        <p class="ph-p">Profesor en UPC (desde 2011) y PUCP. Autor y coautor de más de 20 publicaciones jurídicas en revistas especializadas y obras colectivas de América Latina, Europa y EE. UU. Ponente en más de 60 conferencias nacionales e internacionales.</p>
       </div>
       <div class="ph-nav">
         <button class="btn-home" onclick="goTo('inicio')">← Inicio</button>
@@ -709,7 +715,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
           <div class="tl-body">
             <div class="tl-t">Profesor — Facultad de Derecho, Pregrado y Posgrado</div>
             <div class="tl-o">Universidad Peruana de Ciencias Aplicadas · Lima</div>
-            <div class="tl-d">Arbitraje (pregrado, 2021–presente) y Seminario de Arbitraje (mar. 2025–presente). Programa Especializado en Arbitraje en Contrataciones con el Estado y Programa Especializado en Derecho Administrativo (Escuela de Posgrado). Cursos de pregrado: Introducción al Derecho y Razonamiento e Investigación Jurídica (2011–2014). Co-entrenador del equipo UPC: 1.er lugar en la Competencia Internacional de Arbitraje y Derecho Mercantil — Universidad Carlos III de Madrid / CNUDMI (2021). Reconocimiento Docente Talento Plata 2023 y 2024.</div>
+            <div class="tl-d">Arbitraje (pregrado, 2021–presente) y Seminario de Arbitraje (mar. 2025–presente). Programa Especializado en Arbitraje en Contrataciones con el Estado y Programa Especializado en Derecho Administrativo (Escuela de Posgrado). Cursos de pregrado: Introducción al Derecho y Razonamiento e Investigación Jurídica (2011–2014). Co-entrenador del equipo UPC: 1.er lugar en la Competencia Internacional de Arbitraje y Derecho Mercantil — Universidad Carlos III de Madrid / CNUDMI (2021). Reconocimiento Docente Talento Plata 2023 y 2024. Entrenador del equipo UPC en la competencia de arbitraje de inversión organizada por American University Washington College of Law y la Universidad Externado de Colombia (Washington D. C., marzo de 2026).</div>
             <div class="tl-tags">
               <span class="ttag">Arbitraje</span>
               <span class="ttag">Seminario de Arbitraje</span>
@@ -726,7 +732,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
       <div class="sec-head"><div class="s-lbl">Formación académica</div><div class="s-h">Educación</div></div>
       <div class="spec-list">
         <div class="spec-r">
-          <div class="spec-l">2025–2026</div>
+          <div class="spec-l">2025–2027</div>
           <div class="spec-v"><strong>ICC Advanced Arbitration Academy in Latin America</strong> · ICC Dispute Resolution Services · Miami, São Paulo, Buenos Aires, Bogotá, Ciudad de México</div>
         </div>
         <div class="spec-r">
@@ -861,6 +867,36 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="pub">
           <div class="pub-yr">2026</div>
           <div class="pub-body">
+            <div class="pub-t"><span class="pub-co">Coautoría</span>La distribución de la competencia cautelar entre jueces y árbitros en el arbitraje peruano y límites frente a terceros</div>
+            <div class="pub-v">Con Paolo Bazo Palacios · Revista RPDE N.° 80, octubre 2026</div>
+            <a href="https://rpde.tytl.com.pe/la-distribucion-de-la-competencia-cautelar-entre-jueces-y-arbitros-en-el-arbitraje-peruano-y-limites-frente-a-terceros/" class="pub-link" target="_blank">Leer artículo →</a>
+          </div>
+        </div>
+        <div class="pub">
+          <div class="pub-yr">2026</div>
+          <div class="pub-body">
+            <div class="pub-t"><span class="pub-co">Coautoría</span>Capítulo Perú</div>
+            <div class="pub-v">Con Hugo Forno Odría · En: Guía de reconocimiento y ejecución de laudos extranjeros en Iberoamérica (2026) · Eds: Michelle Vasco, María Paula Jijón y Natalia Negret · CIIAM y Jus Mundi</div>
+            <a href="https://jusmundi.com/en/document/pdf/publication/es-guia-de-reconocimiento-y-ejecucion-de-laudos-extranjeros-en-iberoamerica" class="pub-link" target="_blank">Leer publicación →</a>
+          </div>
+        </div>
+        <div class="pub">
+          <div class="pub-yr">2026</div>
+          <div class="pub-body">
+            <div class="pub-t">Comentario al artículo 21</div>
+            <div class="pub-v">En: Comentarios a la Ley de Arbitraje Peruana, tomo I (2026) · Coord: David Ortiz Gaspar · Palestra Editores · Lima</div>
+          </div>
+        </div>
+        <div class="pub">
+          <div class="pub-yr">2026</div>
+          <div class="pub-body">
+            <div class="pub-t">Más allá de las partes en disputa: la función interpretativa de las opiniones de partes no contendientes en el arbitraje de inversión</div>
+            <div class="pub-v">En: Contratación Pública, Arbitraje y JPRD: Ley 32069 y su Reglamento (2026) · Círculo de Arbitraje con el Estado (CAE) · Lima</div>
+          </div>
+        </div>
+        <div class="pub">
+          <div class="pub-yr">2026</div>
+          <div class="pub-body">
             <div class="pub-t"><span class="pub-co">Coautoría</span>Retos y oportunidades en la aplicación del Código de Conducta de la CNUDMI para árbitros en la solución de controversias internacionales relativas a inversiones</div>
             <div class="pub-v">Con Evelyn Silva y Soledad Huaman · Revista Derecho &amp; Sociedad N.° 65, enero 2026 · Asociación Derecho &amp; Sociedad · PUCP</div>
             <a href="https://revistas.pucp.edu.pe/index.php/derechoysociedad/article/view/33201/28568" class="pub-link" target="_blank">Leer artículo →</a>
@@ -895,7 +931,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
           <div class="pub-body">
             <div class="pub-t">Investor-State Dispute Prevention Institutions in Latin America — The Case of Peru</div>
             <div class="pub-v">Symposium on Institutionalizing Investment Dispute Prevention · AJIL Unbound, Volume 118 · American Journal of International Law, noviembre 2024 · Cambridge University Press / The American Society of International Law</div>
-            <a href="https://www.cambridge.org/core/journals/american-journal-of-international-law/article/investorstate-dispute-prevention-institutions-in-latin-america-the-case-of-peru/8F3A9B2C4E1D7F6A5B0C3D8E2F4A1B9C" class="pub-link" target="_blank">Leer artículo →</a>
+            <a href="https://doi.org/10.1017/aju.2024.44" class="pub-link" target="_blank">Leer artículo →</a>
           </div>
         </div>
         <div class="pub">
@@ -982,7 +1018,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
           <div class="pub-yr">2011</div>
           <div class="pub-body">
             <div class="pub-t">Schlechtriem &amp; Schwenzer: Comentario sobre la Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías</div>
-            <div class="pub-v">Thompson Reuters – Aranzadi, 2011 · Traducción al español de los comentarios a los artículos 11, 72 y 73</div>
+            <div class="pub-v">Thomson Reuters – Aranzadi, 2011 · Traducción al español de los comentarios a los artículos 11, 72 y 73</div>
             <a href="https://editorial.tirant.com/mex/ebook/schlechtriem--schwenzer-comentario-sobre-la-convencion-de-las-naciones-unidas-sobre-los-contratos-de-compraventa-internacional-ingeborg-schwenzer-9788491904915" class="pub-link" target="_blank">Leer artículo →</a>
           </div>
         </div>
@@ -999,7 +1035,6 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
           <div class="pub-body">
             <div class="pub-t">Derecho de Autor 2.0: Retos de la Compensación por Copia Privada</div>
             <div class="pub-v">Newsletter Sociedad Libre N.° 21 · Universidad Peruana de Ciencias Aplicadas</div>
-            <a href="https://pregrado.upc.edu.pe/facultad-de-derecho/" class="pub-link" target="_blank">Leer artículo →</a>
           </div>
         </div>
       </div>
@@ -1009,6 +1044,18 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
     <div class="sec">
       <div class="sec-head"><div class="s-lbl">Actividad internacional</div><div class="s-h">Conferencias y congresos — selección 2023–2026</div></div>
       <div style="display:flex;flex-direction:column">
+        <div class="conf-item">"IV Congreso de Arbitraje y JPRD" <span style="color:var(--muted);font-size:11px">· Diciembre 2026 · Equipo Moot UPC</span></div>
+        <div class="conf-item">"Bolivian Arbitration Review 2026" <span style="color:var(--muted);font-size:11px">· Octubre 2026 · La Paz, Bolivia</span></div>
+        <div class="conf-item">"Inversiones entre Perú y Brasil en Perspectiva Internacional: Seguridad Jurídica y Mecanismos de Protección" <span style="color:var(--muted);font-size:11px">· Septiembre 2026 · CAM-CCBP y CAMBRAPER</span></div>
+        <div class="conf-item">"UNCITRAL LAC Days — Xperiencia Arbitral 2026" <span style="color:var(--muted);font-size:11px">· Septiembre 2026 · Equipo de Arbitraje UPC</span></div>
+        <div class="conf-item">"Arbitration under scrutiny: Are we doing it right?" <span style="color:var(--muted);font-size:11px">· Agosto 2026 · ICC YAAF, en el marco del 8th ICC Peruvian Arbitration Day</span></div>
+        <div class="conf-item">"I Taller de Arbitraje en la Contratación Pública" <span style="color:var(--muted);font-size:11px">· Julio 2026 · RESOLUTIO SNCI</span></div>
+        <div class="conf-item">"III Congreso de Arbitraje &amp; JPRD" <span style="color:var(--muted);font-size:11px">· Julio 2026 · Equipo Moot UPC</span></div>
+        <div class="conf-item">"I Congreso de Arbitraje" <span style="color:var(--muted);font-size:11px">· Julio 2026 · Cámara de Comercio Chancay World, Colegio de Abogados de Lima y Autoridad Portuaria Nacional</span></div>
+        <div class="conf-item">"Del Contrato APP al Arbitraje de Inversión: La Experiencia hondureña" <span style="color:var(--muted);font-size:11px">· Junio 2026 · Tegucigalpa, Honduras · CEIA, capítulo Honduras, y Cámara de Comercio e Industria de Tegucigalpa</span></div>
+        <div class="conf-item">"Conversatorio sobre la experiencia del arbitraje de inversión en Honduras y Perú" <span style="color:var(--muted);font-size:11px">· Junio 2026 · UNITEC, Honduras</span></div>
+        <div class="conf-item">"II Congreso de Arbitraje: Arbitraje Comercial y de Inversiones" <span style="color:var(--muted);font-size:11px">· Junio 2026 · THĒMIS e ICC YAAF</span></div>
+        <div class="conf-item">"Moot UPICC de Arbitraje Comercial 2026" <span style="color:var(--muted);font-size:11px">· Junio 2026 · Cusco, Perú · Moot de Arbitraje Peruano y Universidad Andina del Cusco</span></div>
         <div class="conf-item">"Primera jornada de arbitraje Perú - Brasil" <span style="color:var(--muted);font-size:11px">· Abril 2026 · Centro de Arbitraje Binacional CAM-CCBP, Universidad Peruana de Ciencias Aplicadas y Cámara de Comercio Brasil Perú (CAMBRAPER)</span></div>
         <div class="conf-item">"II Congreso de Arbitraje &amp; JPRD" <span style="color:var(--muted);font-size:11px">· Abril 2026 · Equipo Moot UPC</span></div>
         <div class="conf-item">"Presentación de la Segunda Edición de la Revista Arbitri" <span style="color:var(--muted);font-size:11px">· Diciembre 2025 · Asociación Arbitri</span></div>
@@ -1026,6 +1073,16 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
         <div class="conf-item">"XVII Congreso Internacional de Arbitraje" <span style="color:var(--muted);font-size:11px">· Septiembre 2023 · CARC-PUCP</span></div>
       </div>
       <p style="font-size:12px;color:var(--muted);margin-top:16px;font-style:italic">Más de 60 conferencias nacionales e internacionales desde 2020, incluyendo ITA-ALARB Americas Workshop, 8th ICC YAF Global Conference, Washington Arbitration Week, GAR Interactive BITs, entre otras.</p>
+    </div>
+
+    <!-- EN MEDIOS -->
+    <div class="sec">
+      <div class="sec-head"><div class="s-lbl">Prensa y entrevistas</div><div class="s-h">En medios</div></div>
+      <div style="display:flex;flex-direction:column">
+        <div class="conf-item">"Bienes y arbitraje: Justicia fuera de los tribunales" <span style="color:var(--muted);font-size:11px">· Junio 2026 · LP – Pasión por el Derecho · <a href="https://www.youtube.com/live/3kHFPj3qqvk" target="_blank" style="color:inherit">Ver entrevista →</a></span></div>
+        <div class="conf-item">"Agua sí, oro no: la consigna que puso en jaque el modelo minero de República Dominicana" <span style="color:var(--muted);font-size:11px">· Mayo 2026 · El País · <a href="https://elpais.com/america-futura/2026-05-20/agua-si-oro-no-la-consigna-que-puso-en-jaque-el-modelo-minero-de-republica-dominicana.html" target="_blank" style="color:inherit">Leer nota →</a></span></div>
+        <div class="conf-item">"View from Peru: an interview with Ricardo Ampuero Llerena" <span style="color:var(--muted);font-size:11px">· Global Arbitration Review · <a href="https://globalarbitrationreview.com/article/view-peru-interview-ricardo-ampuero-llerena" target="_blank" style="color:inherit">Leer entrevista →</a></span></div>
+      </div>
     </div>
 
   </div>
@@ -1184,7 +1241,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
                style="font-size:12px;color:var(--muted);line-height:1.5;cursor:pointer"
              >
                Acepto que la información se use exclusivamente para gestionar esta consulta,
-               conforme a la política de privacidad.
+               conforme a la <a href="#" onclick="event.preventDefault();goTo('privacidad')" style="color:inherit;text-decoration:underline">política de privacidad</a>.
              </label>
          
            </div>
@@ -1265,6 +1322,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
           <div class="ic-l">Perfiles verificados</div>
           <div class="ic-links">
             <a href="https://www.linkedin.com/in/ricardoampuero/" class="ic-link" target="_blank">LinkedIn →</a>
+            <a href="https://www.linkedin.com/company/ricardo-ampuero-arbitraje-y-consultoria" class="ic-link" target="_blank">RA Arbitraje &amp; Consultoría en LinkedIn →</a>
             <a href="https://jusconnect.com/en/p/ricardo-ampuero-llerena" class="ic-link" target="_blank">JUSconnect →</a>
             <a href="https://globalarbitrationreview.com/tools/arbitrator-research-tool/profile/35384/ricardo-manuel-ampuero-llerena" class="ic-link" target="_blank">GAR Arbitrator Profile →</a>
           </div>
@@ -1282,9 +1340,134 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
   </footer>
 </div>
 
+<!-- ═══════════════════════════════════════════
+     PERITAJES
+═══════════════════════════════════════════ -->
+<div id="page-peritajes" class="page">
+<!-- ===================== COPIAR DESDE AQUÍ ===================== -->
+<style>
+#peritajes{--per:#9a6a2f;--per-dark:#4f3312;--per-bg:#f3ece1;font-family:var(--sans,'DM Sans',system-ui,sans-serif);color:var(--ink,#1a1a1a)}
+#peritajes .per-head{background:var(--per-dark);color:#fff;padding:64px 24px 56px}
+#peritajes .per-wrap{max-width:1040px;margin:0 auto}
+#peritajes .per-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
+#peritajes h2{font-family:var(--serif,'EB Garamond',Georgia,serif);font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.1;margin-bottom:18px}
+#peritajes .per-lead{font-size:17px;line-height:1.65;max-width:680px;opacity:.92;font-weight:300}
+#peritajes .per-lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;margin-top:26px;overflow:hidden}
+#peritajes .per-lang button{background:transparent;color:#fff;border:0;padding:7px 16px;font:500 12px var(--sans,'DM Sans');letter-spacing:.06em;cursor:pointer}
+#peritajes .per-lang button.on{background:#fff;color:var(--per-dark)}
+#peritajes .per-body{padding:56px 24px 72px}
+#peritajes h3{font-family:var(--serif,'EB Garamond',Georgia,serif);font-weight:500;font-size:28px;margin-bottom:22px;color:var(--per-dark)}
+#peritajes .per-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:56px}
+#peritajes .per-card{background:#fff;border:1px solid #e4e2da;border-top:3px solid var(--per);border-radius:4px;padding:22px 20px}
+#peritajes .per-card h4{font-size:15px;font-weight:500;margin-bottom:8px}
+#peritajes .per-card p{font-size:14px;line-height:1.6;color:var(--muted,#6b6b66)}
+#peritajes .per-two{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-bottom:56px}
+#peritajes ul.per-list{list-style:none}
+#peritajes ul.per-list li{padding:14px 0;border-bottom:1px solid #e4e2da;font-size:15px;line-height:1.55}
+#peritajes ul.per-list li strong{font-weight:500;color:var(--per-dark)}
+#peritajes .per-why{background:var(--per-bg);border-radius:4px;padding:28px 26px}
+#peritajes .per-why p{font-size:15px;line-height:1.65;margin-bottom:14px}
+#peritajes .per-why .per-quote{font-family:var(--serif,'EB Garamond',Georgia,serif);font-style:italic;font-size:20px;line-height:1.4;color:var(--per-dark)}
+#peritajes .per-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:48px;counter-reset:s}
+#peritajes .per-step{counter-increment:s;padding-left:46px;position:relative;font-size:14px;line-height:1.6;color:var(--muted,#6b6b66)}
+#peritajes .per-step::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--per);color:#fff;font:500 14px/32px var(--sans,'DM Sans');text-align:center}
+#peritajes .per-step strong{display:block;color:var(--ink,#1a1a1a);font-weight:500;margin-bottom:4px}
+#peritajes .per-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid #e4e2da;padding-top:32px}
+#peritajes .per-cta p{font-size:14px;color:var(--muted,#6b6b66);max-width:560px;line-height:1.6}
+#peritajes .per-btn{display:inline-block;background:var(--per-dark);color:#fff;text-decoration:none;font:500 13px var(--sans,'DM Sans');padding:13px 26px;border-radius:3px}
+#peritajes .per-btn:hover{background:var(--per)}
+#peritajes [data-lang="en"]{display:none}
+#peritajes.en [data-lang="es"]{display:none}
+#peritajes.en [data-lang="en"]{display:revert}
+@media(max-width:760px){#peritajes .per-two{grid-template-columns:1fr}}
+</style>
+
+<section id="peritajes">
+  <div class="per-head"><div class="per-wrap">
+    <div class="per-eyebrow"><span data-lang="es">Peritajes</span><span data-lang="en">Expert evidence</span></div>
+    <h2><span data-lang="es">Opinión experta en derecho peruano</span><span data-lang="en">Peruvian law expert</span></h2>
+    <p class="per-lead" data-lang="es">Elaboro informes periciales y opiniones legales sobre derecho peruano para arbitrajes internacionales y procesos ante cortes extranjeras, y sustento mis conclusiones como experto en audiencia.</p>
+    <p class="per-lead" data-lang="en">I prepare expert reports and legal opinions on Peruvian law for international arbitration and foreign court proceedings, and testify as an expert witness at hearings.</p>
+    <div class="per-lang" role="group" aria-label="Idioma"><button type="button" class="on" data-set="es">ES</button><button type="button" data-set="en">EN</button></div>
+  </div></div>
+
+  <div class="per-body"><div class="per-wrap">
+    <h3><span data-lang="es">Materias</span><span data-lang="en">Areas of expertise</span></h3>
+    <div class="per-grid">
+      <div class="per-card"><h4><span data-lang="es">Inversiones y tratados</span><span data-lang="en">Investment and treaties</span></h4><p data-lang="es">Contratos de estabilidad jurídica, convenios con el Estado y la perspectiva peruana en controversias inversionista-Estado.</p><p data-lang="en">Legal stability agreements, State contracts and the Peruvian perspective in investor-State disputes.</p></div>
+      <div class="per-card"><h4><span data-lang="es">Contratación pública</span><span data-lang="en">Public procurement</span></h4><p data-lang="es">Ley General de Contrataciones Públicas (Ley N.° 32069), ejecución de obras, penalidades, ampliaciones de plazo y Juntas de Prevención y Resolución de Disputas.</p><p data-lang="en">General Law on Public Procurement (Law No. 32069), construction contracts, penalties, extensions of time and Dispute Boards (JPRD).</p></div>
+      <div class="per-card"><h4><span data-lang="es">Concesiones y APP</span><span data-lang="en">Concessions and PPPs</span></h4><p data-lang="es">Asociaciones público-privadas, concesiones de infraestructura y obras por impuestos.</p><p data-lang="en">Public-private partnerships, infrastructure concessions and the works-for-taxes regime.</p></div>
+      <div class="per-card"><h4><span data-lang="es">Derecho administrativo y regulatorio</span><span data-lang="en">Administrative and regulatory law</span></h4><p data-lang="es">Energía, hidrocarburos, minería y servicios públicos; potestades de la administración y procedimientos.</p><p data-lang="en">Energy, hydrocarbons, mining and utilities; administrative powers and procedures.</p></div>
+      <div class="per-card"><h4><span data-lang="es">Arbitraje en el Perú</span><span data-lang="en">Arbitration in Peru</span></h4><p data-lang="es">Decreto Legislativo 1071: validez del convenio, arbitrabilidad con el Estado, anulación y ejecución de laudos.</p><p data-lang="en">Legislative Decree 1071: validity of the agreement, arbitrability of State disputes, set-aside and enforcement of awards.</p></div>
+      <div class="per-card"><h4><span data-lang="es">Actuación del Estado</span><span data-lang="en">State conduct</span></h4><p data-lang="es">Cómo se forman y documentan las decisiones de las entidades públicas y su valor en una controversia.</p><p data-lang="en">How Peruvian public entities make and record decisions, and their weight in a dispute.</p></div>
+    </div>
+
+    <div class="per-two">
+      <div>
+        <h3><span data-lang="es">Servicios</span><span data-lang="en">Services</span></h3>
+        <ul class="per-list">
+          <li data-lang="es"><strong>Informe pericial escrito</strong> sobre el contenido y la aplicación del derecho peruano.</li>
+          <li data-lang="en"><strong>Written expert report</strong> on the content and application of Peruvian law.</li>
+          <li data-lang="es"><strong>Testimonio en audiencia</strong>, con examen directo y contrainterrogatorio, en español o inglés.</li>
+          <li data-lang="en"><strong>Hearing testimony</strong>, direct and cross-examination, in English or Spanish.</li>
+          <li data-lang="es"><strong>Opinión legal preliminar</strong> para evaluar un caso antes de iniciarlo.</li>
+          <li data-lang="en"><strong>Preliminary legal opinion</strong> to assess a case before filing.</li>
+          <li data-lang="es"><strong>Revisión de informes</strong> del experto de la contraparte.</li>
+          <li data-lang="en"><strong>Review of opposing expert reports</strong>.</li>
+        </ul>
+      </div>
+      <div class="per-why">
+        <h3><span data-lang="es">Por qué</span><span data-lang="en">Why</span></h3>
+        <p class="per-quote" data-lang="es">Conozco el derecho peruano desde el lado del Estado, desde la función arbitral y desde la academia.</p>
+        <p class="per-quote" data-lang="en">I know Peruvian law from the State's side, from the arbitral bench and from academia.</p>
+        <p data-lang="es">Presidí la Comisión Especial del MEF que representa al Perú en controversias internacionales de inversión. Actúo como árbitro en procesos CCI, CCL y CARC-PUCP, y enseño en la PUCP y la UPC. LL.M. por Columbia University (Fulbright).</p>
+        <p data-lang="en">Former Chair of Peru's Special Commission (Ministry of Economy and Finance) representing the State in international investment disputes. Arbitrator in ICC, Lima Chamber of Commerce and PUCP proceedings; professor at PUCP and UPC. LL.M., Columbia University (Fulbright).</p>
+      </div>
+    </div>
+
+    <h3><span data-lang="es">Cómo trabajo</span><span data-lang="en">How I work</span></h3>
+    <div class="per-steps">
+      <div class="per-step" data-lang="es"><strong>Verificación de conflictos</strong>Antes de aceptar cualquier encargo reviso posibles conflictos con mis casos como árbitro.</div>
+      <div class="per-step" data-lang="en"><strong>Conflict check</strong>Before accepting any instruction I check for conflicts with my cases as arbitrator.</div>
+      <div class="per-step" data-lang="es"><strong>Alcance y preguntas</strong>Acordamos las preguntas que debe responder el informe, plazos y honorarios.</div>
+      <div class="per-step" data-lang="en"><strong>Scope and questions</strong>We agree on the questions the report must address, timing and fees.</div>
+      <div class="per-step" data-lang="es"><strong>Informe independiente</strong>Mi opinión es independiente y se ajusta a las Reglas de la IBA sobre Práctica de Prueba.</div>
+      <div class="per-step" data-lang="en"><strong>Independent report</strong>My opinion is independent and follows the IBA Rules on the Taking of Evidence.</div>
+    </div>
+
+    <div class="per-cta">
+      <p data-lang="es">Para evaluar un encargo, indíqueme las partes, la institución y el tema. Respondo en 48 horas hábiles.</p>
+      <p data-lang="en">To assess an instruction, please share the parties, the institution and the issue. I reply within two business days.</p>
+      <a class="per-btn" href="#" onclick="event.preventDefault();goTo('contacto')"><span data-lang="es">Solicitar verificación de conflictos</span><span data-lang="en">Request a conflict check</span></a>
+    </div>
+  </div></div>
+</section>
+
 <script>
-const pages=['inicio','arbitro','asesor','academico','contacto'];
-const titles={inicio:'Ricardo Ampuero Llerena — Árbitro · Asesor · Académico',arbitro:'Árbitro — Ricardo Ampuero Llerena',asesor:'Asesor Legal — Ricardo Ampuero Llerena',academico:'Académico — Ricardo Ampuero Llerena',contacto:'Contacto — Ricardo Ampuero Llerena'};
+(function(){var s=document.getElementById('peritajes');if(!s)return;s.querySelectorAll('.per-lang button').forEach(function(b){b.addEventListener('click',function(){s.classList.toggle('en',b.dataset.set==='en');s.querySelectorAll('.per-lang button').forEach(function(x){x.classList.toggle('on',x===b)})})})})();
+</script>
+
+  <footer>
+    <div class="f-copy">© 2026 Ricardo Ampuero Llerena · Lima, Perú</div>
+    <div class="f-links"><a href="https://www.linkedin.com/in/ricardoampuero/" class="f-link" target="_blank">LinkedIn</a></div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     POLÍTICA DE PRIVACIDAD
+═══════════════════════════════════════════ -->
+<div id="page-privacidad" class="page">
+  <div style="padding:52px 48px 64px;max-width:760px;margin:0 auto">
+    <h2 style="font-family:var(--serif);font-size:40px;font-weight:400;color:var(--black);margin-bottom:20px">Política de privacidad</h2>
+    <p style="font-size:14px;color:var(--mid);line-height:1.75;margin-bottom:14px">Los datos enviados mediante este formulario se utilizan únicamente para atender la consulta y, cuando corresponda, verificar posibles conflictos de interés. No se utilizan con fines comerciales ni se ceden a terceros con ese propósito. El formulario se procesa a través de Formspree, proveedor ubicado en Estados Unidos. Los datos se conservan durante el tiempo necesario para esos fines.</p>
+    <p style="font-size:14px;color:var(--mid);line-height:1.75;margin-bottom:24px">Para solicitar el acceso, la rectificación, la cancelación o la oposición al tratamiento de sus datos, escriba a ricardo.ampuero@columbia.edu.</p>
+    <button class="btn-s" onclick="goTo('contacto')">← Volver a Contacto</button>
+  </div>
+</div>
+
+<script>
+const pages=['inicio','arbitro','asesor','academico','peritajes','contacto','privacidad'];
+const titles={inicio:'Ricardo Ampuero Llerena — Árbitro · Asesor · Académico',arbitro:'Árbitro — Ricardo Ampuero Llerena',asesor:'Asesor Legal — Ricardo Ampuero Llerena',academico:'Académico — Ricardo Ampuero Llerena',contacto:'Contacto — Ricardo Ampuero Llerena',peritajes:'Peritajes — Ricardo Ampuero Llerena',privacidad:'Política de privacidad — Ricardo Ampuero Llerena'};
 
 function goTo(name){
   pages.forEach(p=>{
@@ -1293,7 +1476,7 @@ function goTo(name){
   });
   document.querySelectorAll('.nl').forEach(l=>{
     l.classList.remove('on');
-    const map={arbitro:'arb',asesor:'ase',academico:'aca'};
+    const map={arbitro:'arb',asesor:'ase',academico:'aca',peritajes:'per'};
     if(map[name]&&l.classList.contains(map[name]))l.classList.add('on');
   });
   document.title=titles[name]||titles.inicio;
