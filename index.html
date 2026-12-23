@@ -59,7 +59,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(249,249,246,.96);backdrop-
 .wrap{max-width:1080px;margin:0 auto;padding:0 48px}
 .hero{padding:76px 48px 60px;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:max-content 210px;gap:60px;align-items:start}
 .hero-ey{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
-.hero-name{font-family:var(--serif);font-size:58px;font-weight:400;line-height:1.04;color:var(--black);letter-spacing:-.01em;margin-bottom:6px}
+.hero-name{font-family:var(--serif);font-size:58px;font-weight:400;line-height:1.04;color:var(--logo);letter-spacing:-.01em;margin-bottom:6px}
 .hero-name em{font-style:italic}
 .hero-bio{font-size:14px;color:var(--mid);line-height:1.78;max-width:460px;margin-bottom:32px}
 .hero-ctas{display:flex;gap:10px;flex-wrap:wrap}
@@ -285,7 +285,7 @@ footer{padding:22px 48px;border-top:1px solid var(--line);display:flex;justify-c
       <p class="hero-bio">Abogado peruano con más de 15 años de experiencia en arbitraje internacional, derecho de inversiones y solución de controversias con el Estado. Árbitro en procesos nacionales e internacionales administrados por la CCI y otros centros, así como en arbitrajes ad hoc. Como asesor y representante de parte, cuenta con experiencia en controversias ante la CCI, el CIADI, la CPA y bajo las reglas de la CNUDMI. LL.M., Columbia University (Fulbright Scholar). Abogado por la UPC (Valedictorian). Docente universitario en la PUCP y la UPC.</p>
       <div class="hero-ctas">
         <button class="btn-p" onclick="goTo('contacto')">Contactar para arbitraje</button>
-        <a href="CV-Ricardo-Ampuero-Llerena.pdf" download class="btn-s" target="_blank">Descargar hoja de vida</a>
+        <a href="CV-Ricardo-Ampuero-Llerena.pdf" data-href-es="CV-Ricardo-Ampuero-Llerena.pdf" data-href-en="CV-Ricardo-Ampuero-Llerena-EN.pdf" download class="btn-s" target="_blank">Descargar hoja de vida</a>
       </div>
     </div>
     <div class="hero-photo" style="margin-left: 50px;">
@@ -1558,6 +1558,7 @@ function apply(l){
   document.querySelectorAll('[placeholder]').forEach(e=>{if(!e.dataset.phEs)e.dataset.phEs=e.placeholder;e.placeholder=l==='en'?(I18N[e.dataset.phEs]||e.dataset.phEs):e.dataset.phEs});
   const per=document.getElementById('peritajes');if(per){per.classList.toggle('en',l==='en');per.querySelectorAll('.per-lang button').forEach(b=>b.classList.toggle('on',b.dataset.set===l))}
   document.querySelectorAll('.lang-sw button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  document.querySelectorAll('[data-href-en]').forEach(a=>{a.href=l==='en'?a.dataset.hrefEn:a.dataset.hrefEs});
   const act=document.querySelector('.page.active');const nm=act?act.id.replace('page-',''):'inicio';
   document.title=window.tr(titles[nm]||titles.inicio);
   try{localStorage.setItem('lang',l)}catch(e){}
